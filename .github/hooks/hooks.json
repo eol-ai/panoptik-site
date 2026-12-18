@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "/home/eol/forge/bin/pm-hook-session-start"
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "/home/eol/forge/bin/pm-hook-pre-tool"
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "/home/eol/forge/bin/pm-hook-post-tool"
+      }
+    ],
+    "sessionEnd": [
+      {
+        "type": "command",
+        "bash": "/home/eol/forge/bin/pm-hook-session-end"
+      }
+    ]
+  }
+}
