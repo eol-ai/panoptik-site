@@ -4,25 +4,25 @@
     "sessionStart": [
       {
         "type": "command",
-        "bash": "/home/eol/forge/bin/pm-hook-session-start"
+        "bash": "[ -x /home/eol/forge/bin/pm-hook-session-start ] && exec /home/eol/forge/bin/pm-hook-session-start || exit 0"
       }
     ],
     "preToolUse": [
       {
         "type": "command",
-        "bash": "/home/eol/forge/bin/pm-hook-pre-tool"
+        "bash": "[ -x /home/eol/forge/bin/pm-hook-pre-tool ] && exec /home/eol/forge/bin/pm-hook-pre-tool || exit 0"
       }
     ],
     "postToolUse": [
       {
         "type": "command",
-        "bash": "/home/eol/forge/bin/pm-hook-post-tool"
+        "bash": "[ -x /home/eol/forge/bin/pm-hook-post-tool ] && exec /home/eol/forge/bin/pm-hook-post-tool || exit 0"
       }
     ],
     "sessionEnd": [
       {
         "type": "command",
-        "bash": "/home/eol/forge/bin/pm-hook-session-end"
+        "bash": "[ -x /home/eol/forge/bin/pm-hook-session-end ] && exec /home/eol/forge/bin/pm-hook-session-end || exit 0"
       }
     ]
   }
